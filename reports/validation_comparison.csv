@@ -1,0 +1,5 @@
+recommender,evaluated_users,users_with_hits,precision@10,recall@10,map@10,ndcg@10
+Popularity,347,21,0.006052,0.060519,0.019872,0.029175
+Title-only content,347,11,0.00317,0.0317,0.010522,0.015523
+Collaborative,347,16,0.004611,0.04611,0.019036,0.025372
+Hybrid,347,27,0.007781,0.07781,0.039709,0.04845
